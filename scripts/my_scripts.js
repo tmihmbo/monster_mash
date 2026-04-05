@@ -19,7 +19,7 @@ $(document).ready(function() {
     let headClicks = 0;
 
     $("#head").click(function() {
-        if (headClicks < 3) {
+        if (headClicks < 8) {
             $(this).stop().animate({ left: "-=367px" }, 500);
             headClicks++;
         } else {
@@ -44,7 +44,7 @@ $(document).ready(function() {
     let eyesClicks = 0;
 
     $("#eyes").click(function() {
-        if (eyesClicks < 3) {
+        if (eyesClicks < 8) {
             $(this).stop().animate({ left: "-=367px" }, 500);
             eyesClicks++;
         } else {
@@ -70,7 +70,7 @@ $(document).ready(function() {
     let noseClicks = 0;
 
     $("#nose").click(function() {
-        if (noseClicks < 3) {
+        if (noseClicks < 8) {
             $(this).stop().animate({ left: "-=367px" }, 500);
             noseClicks++;
         } else {
@@ -94,7 +94,7 @@ $(document).ready(function() {
     let mouthClicks = 0;
 
     $("#mouth").click(function() {
-        if (mouthClicks < 3) {
+        if (mouthClicks < 8) {
             $(this).stop().animate({ left: "-=367px" }, 500);
             mouthClicks++;
         } else {
