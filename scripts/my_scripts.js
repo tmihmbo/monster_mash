@@ -9,7 +9,7 @@ $(document).ready(function() {
         thunder.play().catch(() => {
 });
 
-        setTimeout(lightning, Math.random() * 3500 + 1000);
+        setTimeout(lightning, Math.random() * 5500 + 3000);
     }
 
     lightning();
